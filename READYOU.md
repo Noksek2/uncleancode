@@ -233,7 +233,7 @@ int main(void) {
 
 If you want to become a "proper developer," you MUST:
 * Never touch C-style casts (always write 3-line `static_cast`s for basic math!)
-* Never let a single `*` raw pointer survive (wrap EVERYTHING in `std::unique_ptr` and references!) forget `inline` keywords (even if the compiler ignores you!) dont use `std namespaec std` Never write a simple `switch` statement—you MUST use the **`virtual func HekHek` pattern** with 15 layers of inheritance! and blabla what ever wht what
+* Never let a single `*` raw pointer survive (wrap EVERYTHING in `std::unique_ptr` and references!) dont forget `inline` keywords (even if the compiler ignores you!) dont use `std namespaec std` Never write a simple `switch` statement—you MUST use the **`virtual func HekHek` pattern** with 15 layers of inheritance! and blablablablawhatever 
 
 or FOLOLW GOGOGOGLE STYLE it's bible of the c++ code stlye (style)
 
