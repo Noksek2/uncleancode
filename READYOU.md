@@ -244,8 +244,8 @@ Only by following these rules will you be recognized as a "complete developer" w
 
 And anyway, once AGI arrives, you'll be replaced by a chatbot. Beginner developers like you aren't needed anymore. :(
 
-Howdy gg.
+Howdy 
 
 
 
-<img src="../imboob.png" >
+<img src="./imboob.png" >
