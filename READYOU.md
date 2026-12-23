@@ -1,6 +1,24 @@
 # uncle sam >>> uncle bob
 and i dont know about donald trump's empire.
 
+
+
+
+## i don't like to use it <<<< WE DONT CARE!!!!
+
+
+All code must be clean!!! It must be easy to read!!!
+"I didn't use it because of XYZ reason" ===> IRRELEVANT!!!! Everything is about code style!!!!!
+You're worse than a chatbot anyway!!! Just like how someone bad at studying still needs neat handwriting, if a chatbot is going to write the code anyway, you should at least match the style!!!
+
+DONT ARGUE. OR you should be fired!!!
+
+
+
+HERES the samples.
+
+This shows you an incredible way to mock others as beginners with just a single sentence, even if you can't actually develop!!!
+
 ## want goto whats wrong.
 
 ```c
@@ -15,8 +33,11 @@ l_fin:
 ```
 
 
-// OOOO dont use goto your code is spagetti its dirty code what ever.
-// THIS IS ONLY WAY TO WRITE CODE.
+
+
+
+ OOOO dont use goto your code is spagetti its dirty code what ever.<BR>
+THIS IS ONLY WAY TO WRITE CODE.
 
 ```c
 void SoCleanFunctionAboutFinishingProgram(){
@@ -44,6 +65,26 @@ int main(int argc, char** argv){ // main is not CLEAN identifier!!
 }
 
 ```
+
+## C++ CAST IS THE ONLY WAYYYY
+
+```
+ProcessProgressBar((int)((float)(nowCnt) / (float)total * 100.0f));
+
+// How dare you use C CAST!!!!?!?!?!?!?
+
+ProcessProgressBar(static_cast<int>(static_cast<float>(nowCnt) / static_cast<float>(total) * 100.0f)); // THIS IS THE THE ONLY WAY!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! You C-n00b ASSY HOLE!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+
+```
+IT"S ABSOLUTEELY SAFE AND HARMLESS!!!!!! 
+
+DONT USE C CAST ITS HARM AND EVIL 
+
+WHAT EVER I dont use RTTI. or using static cast in itn or float's absolutely same as C cast
+
+BUT COMPANY DONT CARE!! YOU ARE EVIL> You dared to disrespect real-world production, and you deserve to be fired!!!
+
 
 // according to uncle sam
 
@@ -120,4 +161,3 @@ int main(void) {
 }
 ```
 
-## 
