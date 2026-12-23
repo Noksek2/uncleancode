@@ -19,7 +19,7 @@ HERES the samples.
 
 This shows you an incredible way to mock others as beginners with just a single sentence, even if you can't actually develop!!!
 
-## want goto whats wrong.
+## goto
 
 ```c
 int main() {
@@ -66,14 +66,22 @@ int main(int argc, char** argv){ // main is not CLEAN identifier!!
 
 ```
 
-## C++ CAST IS THE ONLY WAYYYY
+## C++ blabla_cast
+C++ CAST IS THE ONLY WAYYYY
 
-```
+```cpp
+
+
 ProcessProgressBar((int)((float)(nowCnt) / (float)total * 100.0f));
 
 // How dare you use C CAST!!!!?!?!?!?!?
 
-ProcessProgressBar(static_cast<int>(static_cast<float>(nowCnt) / static_cast<float>(total) * 100.0f)); // THIS IS THE THE ONLY WAY!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! You C-n00b ASSY HOLE!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ProcessProgressBar(static_cast<int>((nowCnt) / (float)total * 100.0f));
+
+// NOP!!! 
+
+
+ProcessProgressBar(static_cast<int>(static_cast<float>(nowCnt) / static_cast<float>(total) * 100.0f)); // THIS IS THE THE ONLY WAY!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! You C-n00b IDIOT ASSY HOLE!!!!!!!!!!!!!!!!!!!!!!!!!!!
 
 
 ```
@@ -87,6 +95,55 @@ BUT COMPANY DONT CARE!! YOU ARE EVIL> You dared to disrespect real-world product
 
 
 // according to uncle sam
+
+
+## DONT USE RAW POINTER!! YOU MUST KILL YOUR PROGRAM!!!!
+
+ONLY UNIQUE PTR IS THE WAY!!!!
+
+and `&` is the ONLY SAFE WAY TO USE reference!!!!
+
+`unique_ptr` HAS ZERO-COST ABSTRACTION OVERHEAD!! How dare someone as incompetent as you touch sacred raw pointers when such a glorious tool exists?!
+
+You are a complete beginner who knows NOTHING about C++. You are a dangerous developer, and you MUST BE FIRED..
+
+If you wish to repent and reflect in the name of Uncle Bob, you MUST switch to `unique_ptr`. RIGHT NOW!!!
+
+Change EVERYTHING to references, and change EVERYTHING to `unique_ptr`. If I see a single `*` symbol, YOU ARE FIRED!!!
+
+
+
+## CONSTEXPR CONSTEXPR CONSTEXPR CONSTEXPR CONSTEXPR CONSTEXPR CONSTEXPR 
+
+static const? no!! 
+
+enum ? YOU NOOBB!!!
+
+#define ? YOU SHOULD DIE!!!
+
+constexpr !!!!!constexpr !!!!!constexpr !!!!!constexpr !!!!!constexpr !!!!!constexpr !!!!!constexpr !!!!!constexpr !!!!!constexpr !!!!!constexpr !!!!!constexpr !!!!!
+
+## inline?
+
+well compiler actually barely care about keywords.
+
+not bad but, i dont like  someone say
+
+
+USE INLINE YU SON OF A BASIC
+
+## `using namespace std;`??
+Actually, I do have a legitimate point to make here. (Serious)
+If you overuse it, name collisions happen all the time—because `std` is packed with super common names like `sort`, `count`, `distance`, etc.
+
+Typing `std::` explicitly is a bit annoying, sure, but it's bearable.
+```cpp
+//well std::endl is shit. i agree.
+std::cout<< "Hell C++ world \n";
+```
+
+<< BUT I DON'T EVEN WANT TO USE THE STL ANYWAY, SO I DON'T CARE :(((((((((((((((((((((((((
+
 
 ## dont care about code style AGI vibe code era
 
@@ -107,8 +164,17 @@ aaaa {
 
 ## oop x oops o
 
+Design Patterns good, Sure, some are fine, but there are WAY too many.
+
+And please, FOR THE LOVE OF GOD, stop doing this:
+
+```cpp
+switch (type) {
+    case BlaBla: ...
+}
 ```
-```
+---> turning into the `virtual func HekHek` pattern (wheezing under 15 layers of inheritance just to avoid one switch statement)
+
 
 ## fp is fancypup
 It's fancy but actually what is that (oㅅo)?
@@ -161,3 +227,25 @@ int main(void) {
 }
 ```
 
+
+
+## quak quak
+
+If you want to become a "proper developer," you MUST:
+* Never touch C-style casts (always write 3-line `static_cast`s for basic math!)
+* Never let a single `*` raw pointer survive (wrap EVERYTHING in `std::unique_ptr` and references!) forget `inline` keywords (even if the compiler ignores you!) dont use `std namespaec std` Never write a simple `switch` statement—you MUST use the **`virtual func HekHek` pattern** with 15 layers of inheritance! and blabla what ever wht what
+
+or FOLOLW GOGOGOGLE STYLE it's bible of the c++ code stlye (style)
+
+
+https://google.github.io/styleguide/cppguide.html
+
+Only by following these rules will you be recognized as a "complete developer" who complies with **"real-world production code style"**—even if you can't actually code. :)
+
+And anyway, once AGI arrives, you'll be replaced by a chatbot. Beginner developers like you aren't needed anymore. :(
+
+Howdy gg.
+
+
+
+<img src="../temp.png" >
